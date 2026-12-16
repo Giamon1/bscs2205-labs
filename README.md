@@ -1,9 +1,9 @@
 
 # BSCS 2205L Labs
-**Name:** Juan Dela Cruz | **Section:** BSCS 2-A
+**Name:** Gian Carlo J. Permison | **Section:** 9405
 
 ## Lab 1: My Screen Time This Week
-- Notebook: Lab1_LastName.ipynb
+- Notebook: lab1_Permison.ipynb
 
 
 ## Lab 2: Canteen Food Waste
